@@ -1,0 +1,25 @@
+{
+  "name": "p5_orm",
+  "author": "CORE",
+  "license": "GNU",
+  "version": "0.0.0",
+  "disableHashCheck": true,
+  "capturesFolder": "miscapturas",
+  "capturesNumber": 1,
+  "info": {
+    "githubURL": "CORE-UPM/P5_ORM",
+    "serverUrl": "https://aat.dit.upm.es/",
+    "courseId": "395",
+    "assignmentId": "8548"
+  },
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "autocorector": "^3.0.3",
+    "chai": "^4.5.0",
+    "mocha": "^11.1.0",
+    "sequelize": "^6.37.5",
+    "sqlite3": "^5.1.7"
+  }
+}
